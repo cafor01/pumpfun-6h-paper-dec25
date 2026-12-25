@@ -61,6 +61,16 @@ this repository.
 
 - `grade-local --stress 8` on the v4 entry: median **-0.18 SOL**, p10 **-0.33 SOL**, p90 **+0.01 SOL**; **6 of 8** surrogates lost money; the dev score is above 5 of 8 copies. Copies: +0.01, -0.18, -0.26, +0.01, -0.33, -0.16, -0.14, -0.21 SOL.
 
+
+### Review pass (tried and reverted)
+
+A follow-up review pass was applied to `main.ts` (probe hard cap of 24 covered coins, strong
+tier min liquidity 25 SOL, take-profit +25%, trailing arm +6% / give-back 6%, hard stop -10%,
+strict loss-streak skip with no high-momentum bypass) and graded: net PnL **-0.169257414 SOL**,
+fills 56, 28 coins, max drawdown 0.017584315, guardrails met. That is worse than the kept
+version's -0.154542797 SOL, so it was reverted and the kept commit c770794's strategy is what
+ships. The numbers in the tables above are the kept version.
+
 ## Assumptions
 
 - The competition window and the dev window are 24h of SOL-quoted, non-mayhem pump.fun
