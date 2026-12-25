@@ -59,7 +59,7 @@ this repository.
 
 ### Stress numbers
 
-- `grade-local --stress 8` on the v4 entry: median **-0.18 SOL**, p10 **-0.33 SOL**, p90 **+0.01 SOL**; **6 of 8** surrogates lost money; the dev score is above 5 of 8 copies. Copies: +0.01, -0.18, -0.26, +0.01, -0.33, -0.16, -0.14, and one further copy (see `work/grades/stress8.txt`).
+- `grade-local --stress 8` on the v4 entry: median **-0.18 SOL**, p10 **-0.33 SOL**, p90 **+0.01 SOL**; **6 of 8** surrogates lost money; the dev score is above 5 of 8 copies. Copies: +0.01, -0.18, -0.26, +0.01, -0.33, -0.16, -0.14, -0.21 SOL.
 
 ## Assumptions
 
